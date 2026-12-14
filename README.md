@@ -1,7 +1,6 @@
 ### Simon Gühring
 
-MSc Business Analytics, Católica Lisbon (expected February 2027) · BSc International Finance, HfWU.
-I work on risk and time-series questions with R, Python, SQL and Power BI.
+
 
 **Selected work**
 
